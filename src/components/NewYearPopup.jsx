@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { X, Sparkles, ArrowRight } from 'lucide-react'
+import { X, ArrowRight } from 'lucide-react'
 
 // Automatically stop showing on Monday, January 4, 2027 at 00:00 IST
 const EXPIRY_DATE = new Date('2027-01-04T00:00:00+05:30')
@@ -130,17 +130,14 @@ export default function NewYearPopup() {
                 <X size={18} />
               </button>
 
-              {/* Icon badge */}
+              {/* Brand Logo */}
               <div className="relative z-10 flex justify-center mb-5">
-                <div
-                  className="w-14 h-14 rounded-2xl flex items-center justify-center text-white shadow-lg"
-                  style={{
-                    background: 'linear-gradient(135deg, #8E4BEB, #4755E9)',
-                    boxShadow: '0 8px 24px rgba(142, 75, 235, 0.35)',
-                  }}
-                >
-                  <Sparkles size={26} strokeWidth={2} />
-                </div>
+                <img
+                  src="/favicon.png"
+                  alt="Inpixel Labs Logo"
+                  className="h-16 w-16 object-contain drop-shadow-md"
+                  draggable={false}
+                />
               </div>
 
               {/* Eyebrow pill */}
