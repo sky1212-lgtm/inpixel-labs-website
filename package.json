@@ -11,7 +11,7 @@
   "dependencies": {
     "framer-motion": "^14.10.1",
     "lucide-react": "^0.400.0",
-    "nodemailer": "^10.3.1",
+    "nodemailer": "^10.6.11",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
@@ -23,7 +23,7 @@
     "esbuild": "^0.28.1",
     "postcss": "^8.4.40",
     "tailwindcss": "^3.4.7",
-    "vite": "^6.4.5"
+    "vite": "^6.4.6"
   },
   "overrides": {
     "esbuild": "$esbuild"
