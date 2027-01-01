@@ -130,24 +130,14 @@ export default function NewYearPopup() {
                 <X size={18} />
               </button>
 
-              {/* Brand Logo */}
-              <div className="relative z-10 flex justify-center mb-5">
+              {/* Full Brand Logo */}
+              <div className="relative z-10 flex justify-center mb-6">
                 <img
-                  src="/favicon.png"
-                  alt="Inpixel Labs Logo"
-                  className="h-16 w-16 object-contain drop-shadow-md"
+                  src="/logo.png"
+                  alt="Inpixel Labs"
+                  className="h-12 sm:h-14 w-auto object-contain"
                   draggable={false}
                 />
-              </div>
-
-              {/* Eyebrow pill */}
-              <div className="relative z-10 mb-3">
-                <span
-                  className="inline-block text-[11px] font-bold tracking-widest uppercase px-3 py-1 rounded-full"
-                  style={{ color: '#4755E9', background: 'rgba(71, 85, 233, 0.08)' }}
-                >
-                  Inpixel Labs
-                </span>
               </div>
 
               {/* Title */}
