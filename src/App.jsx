@@ -5,6 +5,7 @@ import TechStackSection from './components/TechStackSection'
 import WhyUsSection from './components/WhyUsSection'
 import FooterSection from './components/FooterSection'
 import WhatsAppButton from './components/WhatsAppButton'
+import NewYearPopup from './components/NewYearPopup'
 
 export default function App() {
   return (
@@ -18,6 +19,7 @@ export default function App() {
       </main>
       <FooterSection />
       <WhatsAppButton />
+      <NewYearPopup />
     </div>
   )
 }
